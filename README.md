@@ -1,13 +1,26 @@
+<!-- ========================================================= -->
+
+<!--                    SAKSHAM SHUKLA                         -->
+
+<!-- ========================================================= -->
+
 <!-- TOP BANNER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saksham%20Shukla&fontSize=48&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saksham%20Shukla&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </p>
 
 <!-- TYPING EFFECT -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Data+Analytics+%7C+Software+Development;Python+%7C+SQL+%7C+React+%7C+Flask;Turning+Data+Into+Insights+%F0%9F%9A%80" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Saksham914">
+    <img src="https://img.shields.io/github/followers/Saksham914?style=for-the-badge&logo=github&color=38BDF8&labelColor=0f172a&label=Followers"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Saksham914&style=for-the-badge&color=38BDF8&label=Profile+Views"/>
 </p>
 
 ---
@@ -26,7 +39,7 @@
 
 ---
 
-## 🧠 Tech Stack (My Daily Weapons)
+## 🧠 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,react,flask,mysql,git,github,vscode&theme=dark" />
@@ -34,15 +47,27 @@
 
 ### 📊 Data & Analytics
 
+<p align="center">
+
 `Python` `SQL` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `Excel`
+
+</p>
 
 ### 🌐 Web Development
 
+<p align="center">
+
 `React.js` `JavaScript` `Flask` `HTML` `CSS`
+
+</p>
 
 ### 🤖 AI & Data
 
+<p align="center">
+
 `Prompt Engineering` `API Integration` `EDA` `Feature Engineering`
+
+</p>
 
 ---
 
@@ -69,11 +94,17 @@
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 📊 Customer Churn Analytics & Retention Intelligence
+## 📊 Customer Churn Analytics & Retention Intelligence
 
 > *Turning customer data into actionable business insights.*
+
+<p align="center">
+  <img src="https://img.shields.io/badge/7%2C043-Customers-38BDF8?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/42.7%25-Monthly_Churn-F97316?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/64.0%25-New_%2B_High_Value_Churn-EF4444?style=for-the-badge"/>
+</p>
 
 * 👥 Analyzed **7,043 telecom customers**
 * 📈 Studied churn, retention, revenue and customer behavior
@@ -86,7 +117,7 @@
 
 ---
 
-### 📚 StudyNest — Student Productivity Platform
+## 📚 StudyNest — Student Productivity Platform
 
 > *A full-stack platform designed to help students organize, focus and study better.*
 
@@ -101,17 +132,59 @@
 
 ---
 
-## 📊 GitHub Activity
+# 🎮 Mission Control
 
-<p align="center">
-  <img src="https://img.shields.io/github/repos/Saksham914?style=for-the-badge&logo=github&color=181717" />
-  <img src="https://img.shields.io/github/followers/Saksham914?style=for-the-badge&logo=github&color=181717" />
-  <img src="https://img.shields.io/github/stars/Saksham914?style=for-the-badge&logo=github&color=181717" />
-</p>
+```text
+╔══════════════════════════════════════════════════════╗
+║                  SAKSHAM // 2026                    ║
+╠══════════════════════════════════════════════════════╣
+║                                                      ║
+║  📊 DATA        ████████████████░░░░  ANALYTICS     ║
+║  🤖 AI          █████████████░░░░░░  LEARNING      ║
+║  💻 FULL STACK  ███████████████░░░░░  BUILDING      ║
+║  🧠 DSA         ████████████░░░░░░░░  IMPROVING     ║
+║  ⚙️ BACKEND     █████████████░░░░░░░  EXPLORING     ║
+║                                                      ║
+║  STATUS: ONLINE                                     ║
+║  MODE:   BUILD                                      ║
+║  NEXT:   SHIP SOMETHING USEFUL 🚀                  ║
+║                                                      ║
+╚══════════════════════════════════════════════════════╝
+```
 
 ---
 
-## 🏆 Certifications
+# 🧠 How I Build
+
+```text
+              ┌──────────────┐
+              │    IDEA 💡   │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │   EXPLORE 🔎 │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │   BUILD 💻   │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │  ANALYZE 📊  │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │  IMPROVE ⚡  │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │   SHIP 🚀    │
+              └──────────────┘
+```
+
+---
+
+# 🏆 Certifications
 
 * 🥇 **Oracle Certified AI Foundations Associate**
 * 🧠 **NPTEL — Natural Language Processing**
@@ -121,53 +194,56 @@
 
 ---
 
-## 🌱 Currently Leveling Up
-
-```text
-📊 Data Analytics & Visualization
-🤖 Machine Learning & AI
-💻 Full-Stack Development
-🧠 Data Structures & Algorithms
-⚙️ Backend Development
-🚀 Building Real-World Projects
-```
-
----
-
-## 📈 GitHub Stats
+# 🌱 Currently Leveling Up
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saksham914&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saksham914&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://img.shields.io/badge/Data_Analytics-38BDF8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-818CF8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA-F97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full--Stack-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Backend-EC4899?style=for-the-badge"/>
+
 </p>
 
 ---
 
-## 💻 Most Used Languages
+# 🧩 Contribution Journey
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saksham914&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saksham914&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+# 🤝 Connect With Me
 
 <p align="center">
 
-  <a href="https://linkedin.com/in/sakshamshukla123">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<a href="https://linkedin.com/in/sakshamshukla123">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <a href="mailto:sakshamshukla914@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="mailto:sakshamshukla914@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-  <a href="https://github.com/Saksham914">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://github.com/Saksham914">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </p>
+
+---
+
+<p align="center">
+  <i>“Learn. Build. Analyze. Improve.”</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%"/>
+</p>
+
 
 ---
 
