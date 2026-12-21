@@ -58,7 +58,7 @@ Customer segmentation dashboard using RFM analysis — Recency, Frequency and Mo
 
 **Stack:** `Python` `Pandas` `Streamlit` `Altair` `RFM Segmentation`
 
-[View Repository](https://github.com/Saksham914/E-commerce_Sales_Customer_Insights)
+[Live Demo](https://e-commerce-sales-customerinsights.streamlit.app/) · [View Repository](https://github.com/Saksham914/E-commerce_Sales_Customer_Insights)
 
 ---
 
