@@ -6,6 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=BTech+CSE%2C+SRM+%2727;Data+Analyst+%7C+SQL+%7C+Python+%7C+Power+BI;Building+AI+Agents+and+Data+Products" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/Saksham914">
+    <img src="https://img.shields.io/github/followers/Saksham914?style=for-the-badge&logo=github&color=38BDF8&labelColor=0f172a&label=Followers"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Saksham914&style=for-the-badge&color=38BDF8&label=Profile+Views"/>
+</p>
+
 ## About Me
 
 🎓 **B.Tech Computer Science & Engineering, SRM Institute of Science and Technology (2023–2027)**
@@ -62,7 +69,20 @@ Customer segmentation dashboard using RFM analysis — Recency, Frequency and Mo
 
 ---
 
+### 🌐 Portfolio Website
+This profile, as a live animated website — projects, certificates, tech stack and both my DA and SDE resumes.
+
+**Stack:** `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` `Vercel`
+
+[Live Demo](https://saksham-shukla-portfolio.vercel.app/) · [View Repository](https://github.com/Saksham914/SAKSHAM-SHUKLA-PORTFOLIO)
+
+---
+
 ## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,react,nextjs,mysql,git,github,docker,vscode&theme=dark" />
+</p>
 
 **Data & Analytics:** `SQL` `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `Excel` `Streamlit`
 
@@ -99,4 +119,14 @@ Customer segmentation dashboard using RFM analysis — Recency, Frequency and Mo
 
 [LinkedIn](https://linkedin.com/in/sakshamshukla123) · [GitHub](https://github.com/Saksham914)
 
+## Contribution Journey
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saksham914&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+</p>
+
 *Learn. Build. Analyze. Improve.*
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%"/>
+</p>
