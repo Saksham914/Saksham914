@@ -122,7 +122,11 @@ This profile, as a live animated website — projects, certificates, tech stack 
 ## Contribution Journey
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saksham914&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+  <img src="https://ghchart.rshah.org/38BDF8/Saksham914" width="95%" alt="Saksham914 GitHub contribution chart"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Saksham914&theme=tokyonight&hide_border=true&background=0D1117" alt="Saksham914 GitHub streak stats"/>
 </p>
 
 *Learn. Build. Analyze. Improve.*
