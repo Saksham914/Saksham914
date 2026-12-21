@@ -1,251 +1,102 @@
-<!-- ========================================================= -->
-
-<!--                    SAKSHAM SHUKLA                         -->
-
-<!-- ========================================================= -->
-
-<!-- TOP BANNER -->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saksham%20Shukla&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </p>
 
-<!-- TYPING EFFECT -->
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Data+Analytics+%7C+Software+Development;Python+%7C+SQL+%7C+React+%7C+Flask;Turning+Data+Into+Insights+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=BTech+CSE%2C+SRM+%2727;Data+Analyst+%7C+SQL+%7C+Python+%7C+Power+BI;Building+AI+Agents+and+Data+Products" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Saksham914">
-    <img src="https://img.shields.io/github/followers/Saksham914?style=for-the-badge&logo=github&color=38BDF8&labelColor=0f172a&label=Followers"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Saksham914&style=for-the-badge&color=38BDF8&label=Profile+Views"/>
-</p>
+## About Me
+
+🎓 **B.Tech Computer Science & Engineering, SRM Institute of Science and Technology (2023–2027)**
+📊 Aspiring **Data Analyst** focused on SQL, Python, dashboards and AI-powered analytics
+💻 Also build backend and real-time web applications with Java, Spring Boot, JavaScript and WebRTC
+🛰️ **Data Analysis Intern at DRDO** (Jun–Jul 2026)
 
 ---
 
-## ⚡ Who Am I?
+## Featured Projects
 
-🎓 **B.Tech Computer Science & Engineering (2023–2027)**
-📊 **Data Analytics | Software Development | AI**
-🧠 Strong foundation in **DSA, DBMS & Object-Oriented Programming**
+### 💸 SetuPay — Offline Payment Relay Simulator
+Offline-first payment relay simulator in Java and Spring Boot. Payments are encrypted, relayed through a simulated mesh network to a bridge node, and settled exactly once when connectivity returns.
 
-* 📈 Passionate about **data analysis and data-driven applications**
-* 🐍 Building with **Python, Pandas & NumPy**
-* 💻 Developing web applications using **React & Flask**
-* 🧩 Exploring **AI, APIs & intelligent systems**
-* 🚀 Always learning, building and improving
+- Hybrid encryption with AES-256-GCM + RSA-OAEP
+- Dijkstra-based mesh routing
+- Idempotent settlement to prevent double-debit
+- 15 automated tests passing
 
----
+**Stack:** `Java` `Spring Boot` `H2` `REST APIs`
 
-## 🧠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,react,flask,mysql,git,github,vscode&theme=dark" />
-</p>
-
-### 📊 Data & Analytics
-
-<p align="center">
-
-`Python` `SQL` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `Excel`
-
-</p>
-
-### 🌐 Web Development
-
-<p align="center">
-
-`React.js` `JavaScript` `Flask` `HTML` `CSS`
-
-</p>
-
-### 🤖 AI & Data
-
-<p align="center">
-
-`Prompt Engineering` `API Integration` `EDA` `Feature Engineering`
-
-</p>
+[Live Demo](https://setupay-9w4g.onrender.com) · [View Repository](https://github.com/Saksham914/SetuPay-Offline-Payment-Relay)
 
 ---
 
-## 💼 Experience
+### 🎙️ Airyap — Stranger Matching App
+Real-time stranger-matching app with text chat, voice calls and group audio rooms.
 
-### 🛰️ Defence Research and Development Organisation — *DRDO*
+**Stack:** `JavaScript` `Node.js` `Socket.IO` `WebRTC`
 
+[Live Demo](https://airyap.onrender.com) · [View Repository](https://github.com/Saksham914/Airyap)
+
+---
+
+### 🤖 AI Data Analyst Agent
+Automated daily sales reporting agent. It fetches sales data from Google Sheets, calculates KPIs in JavaScript, uses Google Gemini to explain the numbers, and delivers the final report on Telegram.
+
+- Built as a visual n8n workflow running locally in Docker
+- JavaScript calculates revenue, orders and same-weekday baseline change — the LLM only explains verified numbers
+- Full end-to-end test completed in 8.7 seconds
+
+**Stack:** `n8n` `Docker` `JavaScript` `Google Gemini API` `Telegram Bot API` `Google Sheets`
+
+[View Repository](https://github.com/Saksham914/AI-Data-Analyst-Agent)
+
+---
+
+### 📊 E-commerce Sales & Customer Insights Dashboard
+Customer segmentation dashboard using RFM analysis — Recency, Frequency and Monetary value — to identify Loyal, Potential Loyalist, New and At Risk customers.
+
+**Stack:** `Python` `Pandas` `Streamlit` `Altair` `RFM Segmentation`
+
+[View Repository](https://github.com/Saksham914/E-commerce_Sales_Customer_Insights)
+
+---
+
+## Tech Stack
+
+**Data & Analytics:** `SQL` `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `Excel` `Streamlit`
+
+**Automation & AI:** `n8n` `Docker` `Google Gemini API` `Telegram Bot API`
+
+**Development:** `Java` `Spring Boot` `JavaScript` `React.js` `Node.js` `Socket.IO` `WebRTC` `MySQL` `Git`
+
+---
+
+## Experience
+
+### Defence Research and Development Organisation (DRDO)
 **Data Analysis Intern | Jun 2026 – Jul 2026**
+- Performed exploratory data analysis and visualisation using Python, Pandas, NumPy, Matplotlib and Seaborn
+- Identified patterns and trends to support data-driven reporting
 
-* 📊 Selected and analyzed a **Kaggle dataset** for an independent data analysis assignment
-* 🐍 Performed data preprocessing and **EDA using Python, Pandas & NumPy**
-* 📈 Created data visualizations using **Matplotlib & Seaborn**
-* 🔎 Identified meaningful patterns and trends from the dataset
-
----
-
-### 🏭 SR Engines India Pvt. Ltd.
-
+### SR Engines India Pvt. Ltd.
 **Intern | May 2026 – Jun 2026**
-
-* 📝 Assisted with documentation, reporting and spreadsheet-based workflows
-* ⚙️ Gained exposure to industrial service operations and business reporting
-* 📊 Worked with business reporting processes at a Kirloskar Care Authorized KOEL Care Centre
+- Assisted with documentation, reporting and spreadsheet-based workflows
 
 ---
 
-# 🚀 Featured Projects
+## Certifications
 
-## 📊 Customer Churn Analytics & Retention Intelligence
-
-> *Turning customer data into actionable business insights.*
-
-<p align="center">
-  <img src="https://img.shields.io/badge/7%2C043-Customers-38BDF8?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/42.7%25-Monthly_Churn-F97316?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/64.0%25-New_%2B_High_Value_Churn-EF4444?style=for-the-badge"/>
-</p>
-
-* 👥 Analyzed **7,043 telecom customers**
-* 📈 Studied churn, retention, revenue and customer behavior
-* 🧹 Performed **data cleaning, EDA & feature engineering**
-* 🗄️ Used **SQL** to analyze churn, revenue and customer segments
-* 📊 Identified **42.7% churn** among month-to-month customers
-* 🔎 Found **64.0% churn** among New + High Value customers
-
-**Stack:** `Python` `Pandas` `NumPy` `SQL` `Matplotlib` `Seaborn`
+- Oracle Certified AI Foundations Associate
+- NPTEL — Natural Language Processing
+- Tata — GenAI Powered Data Analytics Job Simulation
+- EY & Microsoft — AI Skills Passport
+- Deloitte Australia — Cyber Job Simulation
 
 ---
 
-## 📚 StudyNest — Student Productivity Platform
+## Connect With Me
 
-> *A full-stack platform designed to help students organize, focus and study better.*
+[LinkedIn](https://linkedin.com/in/sakshamshukla123) · [GitHub](https://github.com/Saksham914)
 
-* 📁 Built notes and academic file management
-* 📤 Implemented user-specific upload & download functionality
-* ✅ Created task management with deadlines and priorities
-* 📊 Added completion tracking and productivity statistics
-* ⏱️ Developed a **Pomodoro-based focus timer**
-* 📈 Built a productivity dashboard
-
-**Stack:** `React` `JavaScript` `Flask` `MySQL`
-
----
-
-# 🎮 Mission Control
-
-```text
-╔══════════════════════════════════════════════════════╗
-║                  SAKSHAM // 2026                    ║
-╠══════════════════════════════════════════════════════╣
-║                                                      ║
-║  📊 DATA        ████████████████░░░░  ANALYTICS     ║
-║  🤖 AI          █████████████░░░░░░  LEARNING      ║
-║  💻 FULL STACK  ███████████████░░░░░  BUILDING      ║
-║  🧠 DSA         ████████████░░░░░░░░  IMPROVING     ║
-║  ⚙️ BACKEND     █████████████░░░░░░░  EXPLORING     ║
-║                                                      ║
-║  STATUS: ONLINE                                     ║
-║  MODE:   BUILD                                      ║
-║  NEXT:   SHIP SOMETHING USEFUL 🚀                  ║
-║                                                      ║
-╚══════════════════════════════════════════════════════╝
-```
-
----
-
-# 🧠 How I Build
-
-```text
-              ┌──────────────┐
-              │    IDEA 💡   │
-              └──────┬───────┘
-                     ↓
-              ┌──────────────┐
-              │   EXPLORE 🔎 │
-              └──────┬───────┘
-                     ↓
-              ┌──────────────┐
-              │   BUILD 💻   │
-              └──────┬───────┘
-                     ↓
-              ┌──────────────┐
-              │  ANALYZE 📊  │
-              └──────┬───────┘
-                     ↓
-              ┌──────────────┐
-              │  IMPROVE ⚡  │
-              └──────┬───────┘
-                     ↓
-              ┌──────────────┐
-              │   SHIP 🚀    │
-              └──────────────┘
-```
-
----
-
-# 🏆 Certifications
-
-* 🥇 **Oracle Certified AI Foundations Associate**
-* 🧠 **NPTEL — Natural Language Processing**
-* 🤖 **Tata — GenAI Powered Data Analytics Job Simulation**
-* 💡 **EY & Microsoft — AI Skills Passport**
-* 🔐 **Deloitte Australia — Cyber Job Simulation**
-
----
-
-# 🌱 Currently Leveling Up
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Data_Analytics-38BDF8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-818CF8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DSA-F97316?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Full--Stack-22C55E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Backend-EC4899?style=for-the-badge"/>
-
-</p>
-
----
-
-# 🧩 Contribution Journey
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saksham914&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</p>
-
----
-
-# 🤝 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/sakshamshukla123">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:sakshamshukla914@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Saksham914">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>“Learn. Build. Analyze. Improve.”</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%"/>
-</p>
-
-
----
-
-
-
+*Learn. Build. Analyze. Improve.*
