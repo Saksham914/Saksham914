@@ -122,11 +122,11 @@ This profile, as a live animated website — projects, certificates, tech stack 
 ## Contribution Journey
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/Saksham914" width="95%" alt="Saksham914 GitHub contribution chart"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Saksham914&theme=tokyonight&hide_border=true&background=0D1117" alt="Saksham914 GitHub streak stats"/>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saksham914/Saksham914/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saksham914/Saksham914/output/github-contribution-grid-snake.svg"/>
+  <img alt="Saksham914 contribution snake animation" src="https://raw.githubusercontent.com/Saksham914/Saksham914/output/github-contribution-grid-snake-dark.svg" width="95%"/>
+</picture>
 </p>
 
 *Learn. Build. Analyze. Improve.*
